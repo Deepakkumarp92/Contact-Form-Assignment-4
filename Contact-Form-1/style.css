@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    justify-content: center;
+    min-height: 100vh;
+    background-image: url(image/bg-img.png);
+    background-size: cover;
+    background-position: center;
+    padding: 22px;
+}
+body,.input-wrapper,.captcha{
+    display: flex;
+    align-items: center;
+}
+.container{
+    max-width: 850px;
+    box-shadow: 0 4px 22px 5px rgba(0, 0, 0, 0.2);
+    padding: 26px;
+    border-radius: 12px;
+}
+.container,.field,.msg{
+    width: 100%;
+}
+.heading{
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+.heading,.field,.option,.msg{
+    font-weight: 500;
+}
+.heading,label,.btn,.field:focus::placeholder,.msg:focus::placeholder{
+    color: #fff;
+}
+.input-wrapper{
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+label{
+    margin-right: 35px;
+    width: 155px;
+}
+.field,.option{
+    padding: 8px;
+}
+.field,.msg{
+    flex: 1;
+}
+.field,.option,.msg{
+    outline: none;
+    border: 2px solid transparent;
+}
+.field,.option,.msg,.captcha{
+    border-radius: 2px;
+}
+.field,.option,.msg,.btn{
+    font-size: 16px;
+    transition: 0.4s ease;
+}
+.option{
+    width: 387px;
+}
+.option,input[type="checkbox"],.btn{
+    cursor: pointer;
+}
+.msg{
+    padding: 4px 0 0 10px;
+}
+.captcha{
+    width: 250px;
+    height: 60px;
+}
+.captcha,.btn:hover{
+    background-color: #fff;
+}
+.box{
+    width: 22px;
+    height: 22px;
+    border: 2px solid #555;
+    margin: 0 10px;
+}
+span{
+    font-size: 14px;
+    color: #222;
+    margin-right: 55px;
+}
+span,.btn{
+    font-weight: 600;
+}
+.captcha-img{
+    width: 45px;
+    height: auto;
+}
+.btn-wrapper{
+    border-top: 1px solid #fff;
+    padding: 22px 0 28px 0;
+}
+.btn{
+    padding: 10px 40px;
+    border-radius: 4px;
+}
+.btn,.field:focus,.option:focus,.msg:focus{
+    background-color: transparent;
+    border: 2px solid #fff;
+}
+.btn:hover{
+    color: #0c9eca;
+}
+@media (max-width: 768px){
+    .heading,.btn-wrapper{
+        text-align: center;
+    }
+    .field,.msg{
+        flex: none;
+    }
+}

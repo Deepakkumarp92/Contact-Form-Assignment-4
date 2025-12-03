@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+body{
+    align-items: center;
+    min-height: 100vh;
+    background-color: #292c33;
+    padding: 22px 0;
+}
+body,.row,.contact-row{
+    display: flex;
+    justify-content: center;
+}
+.container,.field{
+    width: 100%;
+}
+.row{
+    text-align: center;
+}
+.row,.contact-row{
+    flex-wrap: wrap;
+}
+.col-left{
+    position: absolute;
+    top: 15%;
+    left: 9%;
+    z-index: 1;
+}
+.col-right{
+    position: relative;
+    margin-left: 350px;
+}
+.col-left,.col-right{
+    width: 650px;
+}
+.contact-col{
+    width: 235px;
+    margin: 8px;
+    padding: 38px 0;
+}
+.contact-col,.btn:hover{
+    background-color: #fff;
+}
+.info-text{
+    line-height: 1.6em;
+}
+.info-text a{
+    text-decoration: none;
+    border-bottom: 1px solid #555;
+}
+.info-text a,.btn{
+    color: #153b59;
+}
+.contact-heading{
+    margin: 6px 0 14px 0;
+}
+.contact-title{
+    font-size: 55px;
+    font-weight: 800;
+}
+.contact-heading,.contact-title{
+    font-family: "Source Sans 3", sans-serif;
+}
+.contact-form{
+    background-color: #8ad8e4;
+    padding: 4rem 6rem 4rem 8rem;
+}
+.input-wrapper{
+    margin: 26px 0;
+}
+.field{
+    padding: 10px;
+    outline: none;
+    border: 2px solid transparent;
+}
+.field::placeholder{
+    color: #888;
+}
+.field,.btn{
+    font-size: 16px;
+    transition: 0.4s ease;
+}
+.field:focus,.btn{
+    background-color: transparent;
+    border: 2px solid #fff;
+}
+.field:focus::placeholder{
+    color: #fff;
+}
+.btn{
+    padding: 10px 28px;
+    font-weight: 700;
+    cursor: pointer;
+}
+@media (max-width: 768px){
+    .col-left{
+        position: static;
+        margin-bottom: -80px;
+    }
+    .contact-col{
+        width: 270px;
+        margin-bottom: 12px;
+    }
+    .col-right{
+        width: 95%;
+        margin: 0 auto;
+    }
+    .contact-form{
+        padding: 4.5rem 1rem 3rem 1rem;
+    }
+}
+@media (min-width :768px) and (max-width: 1024px){
+    .col-left{
+        position: static;
+        width: 100%;
+        margin-bottom: -90px;
+    }
+    .col-right{
+        width: 70%;
+        margin: 0 auto;
+    }
+    .contact-col{
+        width: calc(50% - 22px);
+    }
+    .contact-form{
+        padding: 7rem 2rem 1rem 2rem;
+    }
+}
+@media(min-width: 1024px) and (max-height: 600px){
+    .col-left{
+        width: 60%;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1280px){
+    .col-left{
+        top: 18%;
+        left: 2%;
+    }
+}

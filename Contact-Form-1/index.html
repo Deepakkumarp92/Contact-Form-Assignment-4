@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Contact Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="heading">Contact form</h1>
+        <form action="#">
+            <div class="input-wrapper">
+                <label for="first-name">Your Name</label>
+                <input type="text" class="field" name="first-name" placeholder="First Name" required>
+                <input type="text" class="field" name="last-name" placeholder="Last Name" required>
+            </div>
+            <div class="input-wrapper">
+                <label for="email">Your Email</label>
+                <input type="email" class="field" name="email" placeholder="e.g. hello@contact.net" required>
+            </div>
+            <div class="input-wrapper">
+                <label for="phone">Phone *</label>
+                <input type="tel" class="field" name="tel-part1" placeholder="###" required>
+                <input type="tel" class="field" name="tel-part2" placeholder="###" required>
+                <input type="tel" class="field" name="tel-part3" placeholder="###" required>
+            </div>
+            <div class="input-wrapper">
+                <label for="subject">Message Subject *</label>
+                <select name="subject" class="option">
+                    <option>Other</option>
+                    <option>Australia</option>
+                    <option>France</option>
+                    <option>Spain</option>
+                    <option>Singapore</option>
+                    <option>New Zealand</option>
+                </select>
+            </div>
+            <div class="input-wrapper">
+                <label for="message">Message</label>
+                <textarea class="msg" rows="6" placeholder="Message" required></textarea>
+            </div>
+            <div class="input-wrapper">
+                <label for="captcha">Verification *</label>
+                <div class="captcha">
+                    <input class="box" type="checkbox">
+                    <span>I'm not a robot</span>
+                    <img class="captcha-img" src="image/recaptcha-img.png" alt="Captcha Image">
+                </div>
+            </div>
+            <div class="btn-wrapper">
+                <button type="submit" class="btn">SUBMIT FORM</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

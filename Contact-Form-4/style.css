@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    min-height: 100vh;
+    padding: 28px;
+}
+body,.social-icon i{
+    align-items: center;
+}
+body,.row,.information,.social-icon i{
+    display: flex;
+}
+body,.row,.social-icon i{
+    justify-content: center;
+}
+body,.ring-circle::before{
+    background-color: #e7faf6;
+}
+.container{
+    max-width: 100%;
+    box-shadow: 0 4px 8px 2px rgba(0, 0, 0, 0.25);
+}
+.container,form{
+    border-radius: 10px;
+}
+.container,.col-left,.col-right,.main-content{
+    position: relative;
+}
+.container,.small-ring-circle::before,.btn{
+    background-color: #fff;
+}
+.ring-circle{
+    width: 475px;
+    height: 475px;
+    top: -8%;
+    left: -32%;
+}
+.ring-circle::before{
+    top: 60px;
+    left: 60px;
+    right: 60px;
+    bottom: 60px;
+}
+.ring-circle,.btn:hover{
+    background-color: #4a9e86;
+}
+.ring-circle,.ring-circle::before,.small-ring-circle,.small-ring-circle::before,.circle-one,.circle-two {
+    border-radius: 50%;
+}
+.ring-circle,.shape-img{
+    z-index: -1;
+}
+.ring-circle::before,.col-left::after,.small-ring-circle::before{
+    content: "";
+}
+.ring-circle,.ring-circle::before,.col-left::after,.small-ring-circle,.small-ring-circle::before,.circle-one,.circle-two,.shape-img{
+    position: absolute;
+}
+form,.col-right{
+    overflow: hidden;
+}
+.row{
+    flex-wrap: wrap;
+}
+.col-left,.col-right{
+    width: 420px;
+    padding: 32px;
+}
+.col-left::after{
+    top: 8%;
+    right: -1%;
+    border-top: 22px solid transparent;
+    border-bottom: 22px solid transparent;
+    border-left: 22px solid #59b99e;
+    transform: rotate(180deg);
+}
+.title{
+    color: #6bb8a0;
+}
+.title,.contact-title{
+    font-size: 26px;
+}
+.title,.desc,.info-text,.social-icon p,.contact-title,.btn{
+    font-weight: 500;
+}
+.desc{
+    margin: 18px 0 32px 0;
+}
+.desc,.social-icon p{
+    color: #4a4a4a;
+}
+.info{
+    margin-bottom: 40px;
+}
+.information{
+    gap: 16px;
+    margin-bottom: 14px;
+}
+.icon-img{
+    width: 25px;
+    height: auto;
+    object-fit: contain;
+}
+.info-text{
+    color: #5d5d5d;
+}
+.social-icon i{
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #4b9b83;
+}
+.social-icon a{
+    text-decoration: none;
+    display: inline-flex;
+    margin-right: 6px;
+}
+.social-icon p{
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+.social-icon i,.field,.btn{
+    transition: 0.4s ease;
+}
+.social-icon i,.contact-title,.field::placeholder,.btn:hover{
+    color: #fff;
+}
+.social-icon i:hover{
+    background-color: #3b8d76;
+    transform: scale(1.1);
+    box-shadow: 0 0 8px 2px rgba(74, 158, 134, 0.7);
+}
+.small-ring-circle{
+    width: 160px;
+    height: 160px;
+    background-color: #cceae2;
+    right: 10%;
+    bottom: -15%;
+}
+.small-ring-circle::before{
+    top: 22px;
+    left: 22px;
+    right: 22px;
+    bottom: 22px;
+}
+.col-right{
+    background-color: #5ab89d;
+}
+.circle-one{
+    background: linear-gradient(135deg, #55b599, #54b196, #4ca289, #499f86);
+    width: 80px;
+    height: 80px;
+    top: 3%;
+    right: 6%;
+}
+.circle-two{
+    background: linear-gradient(135deg, #56b69b, #52ac93, #4ca289, #499f86);
+    width: 110px;
+    height: 110px;
+    top: 26%;
+    right: -4%;
+}
+.main-content{
+    z-index: 1;
+}
+.input-wrapper{
+    margin: 16px 0;
+}
+.field{
+    width: 100%;
+    border: 2px solid #fff;
+    background-color: transparent;
+    padding: 10px 0 10px 14px;
+    outline: none;
+    font-size: 16px;
+}
+.field,.btn{
+    border-radius: 22px;
+}
+.field:focus{
+    border-color: #499f86;
+    box-shadow: 0 0 8px 6px rgba(74, 158, 134, 0.7);
+}
+.btn{
+    padding: 8px 22px;
+    color: #59b99e;
+    font-size: 18px;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+.btn:hover{
+    box-shadow: 0 0 8px 8px rgba(74, 158, 134, 0.7);
+    border-color: #fff;
+}
+.shape-img{
+    width: 200px;
+    height: 350px;
+    background-image: url(image/shape-img.png);
+    background-size: cover;
+    bottom: -23%;
+    right: -15%;
+}
+@media (max-width: 768px){
+    .ring-circle,.small-ring-circle,.shape-img{
+        display: none;
+    }
+    .col-left,.col-right{
+        padding: 24px 16px;
+        width: 100%;
+    }
+    .btn{
+        width: 100%;
+    }
+    .desc,.info-text{
+        font-size: 14px;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px){
+    .col-left,.col-right{
+        width: 50%;
+    }
+}

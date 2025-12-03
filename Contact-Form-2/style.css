@@ -1,0 +1,231 @@
+*{
+    margin: 0;  
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+.container{
+    margin-top: 40px;
+    text-align: center;
+}
+.heading{
+    font-size: 3.6rem;
+    font-family: "Oswald", sans-serif;
+}
+.contact-desc{
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+.contact-form{
+    margin-bottom: 13rem;
+}
+.form-row{
+    gap: 32px;
+}
+.form-row,.content-info{
+    flex-wrap: wrap;
+}
+.form-row,.content-info,.info-box,.info-icon{
+    display: flex;
+}
+.form-row,.content-info,.info-icon{
+    justify-content: center;
+}
+.input-wrapper{
+    margin: 32px 0;
+}
+label{
+    display: block;
+    text-align: left;
+}
+.field{
+    width: 290px;
+    padding: 13px 0 13px 12px;
+    border: 1px solid #ccc;
+}
+.field::placeholder{
+    font-size: 16px;
+}
+.field,.btn{
+    border-radius: 22px;
+    outline: none;
+}
+.field,.content-info{
+    background-color: #e5e5e5;
+}
+.field,.btn,.info-icon{
+    transition: 0.4s ease;
+}
+.field:focus{
+    border-color: #22b8cb;
+    background-color: #f0fafa;
+}
+.btn{
+    width: 610px;
+    background-color: #22b8cb;
+    padding: 10px 0;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+}
+.btn,.info-icon{
+    cursor: pointer;
+}
+.btn,.info-text{
+    font-weight: 600;
+}
+.btn:hover{
+    background-color: #1aa4b5;
+}
+.contact-info-wrapper{
+    background-color: #21baca;
+    height: 290px;
+}
+.contact-info-wrapper,.info-box{
+    position: relative;
+}
+.content-info{
+    top: -27%;
+    transform: translateX(-50%);
+    width: 80%;
+}
+.content-info,.info-icon{
+    position: absolute;
+    left: 50%;
+}
+.info-box{
+    width: 390px;
+    flex-direction: column;
+    padding: 6rem 0;
+}
+.info-box,.info-icon{
+    align-items: center;
+}
+.info-icon{
+    width: 120px;
+    height: 120px;
+    background-color: #1ebbca;
+    color: #f7fcfe;
+    border-radius: 50%;
+    font-size: 55px;
+    top: 6%;
+    transform: translate(-50%, -50%);
+}
+.info-icon:hover{
+    background-color: #188f9b;
+    transform: translate(-50%, -50%) scale(1.1);
+}
+.info-text{
+    color: #2f2f2f;
+    font-size: 14px;
+    margin-top: 24px;
+}
+.footer{
+    background-color: #2f2f2f;
+    padding: 18px 0;
+}
+@media(max-width: 768px){
+    .heading{
+        font-size: 2rem;
+    }
+    .contact-desc{
+        max-width: 90%;
+        margin: 12px auto 12px;
+    }
+    .contact-form{
+        margin-bottom: 6rem;
+    }
+    .form-row{
+        gap: 0;
+    }
+    .input-wrapper{
+        margin: 16px 0;
+    }
+    .field,.btn{
+        width: 330px;
+    }
+    .btn{
+        margin-top: 20px;
+    }
+    .contact-info-wrapper{
+        height: auto;
+        padding: 40px 0;
+    }
+    .content-info{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .content-info,.info-icon{
+        position: static;
+        transform: none;
+    } 
+    .info-box{
+        padding: 22px 0;
+    }
+    .info-icon{
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px; 
+    }
+}
+@media (min-width: 768px) and (max-width: 1440px){
+    .contact-form{
+        margin-bottom: 8rem;
+    }
+    .form-row{
+        gap: 22px;
+    }
+    .field{
+        width: 330px;
+    }
+    .btn{
+        width: 680px;
+    }
+    .contact-info-wrapper{
+        height: auto;
+        padding: 45px 0;
+    }
+    .content-info{
+        width: 95%;
+        margin: 0 auto;
+        padding: 50px 0;
+    }
+    .content-info,.info-icon{
+       position: static;
+       transform: none;
+    }
+    .info-box{
+        padding: 28px 0;
+    }
+    .info-icon{
+        margin-bottom: 20px;
+    }
+    .info-text{
+        font-size: 22px;
+    }
+}
+@media (min-width: 1024px) and (max-width: 1440px){
+    .field{
+        width: 330px;
+    }
+    .btn{
+        width: 680px;
+    }
+    .contact-info-wrapper{
+        padding: 35px 0;
+    }
+    .content-info{
+        padding: 0;
+    }
+    .info-box{
+        width: 32%;
+    }
+    .info-icon{
+        width: 120px;
+        height: 120px;
+        font-size: 45px;
+    }
+    h2,.info-text{
+        font-size: 16px;
+    }
+}
